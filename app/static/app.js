@@ -11,7 +11,7 @@
     'use strict';
 
     var script = document.createElement('script');
-    script.src = 'embed/embed.js?v=2';
+    script.src = 'embed/embed.js?v=3';
     script.defer = true;
     document.head.appendChild(script);
 })();
