@@ -1099,6 +1099,7 @@
                                     </label>
                                 </div>
                                 <button type="submit">Search Peppol</button>
+                                <small class="pl-notice">The identifier you enter is sent to the official Peppol services for the lookup and is not kept by us. <a href="https://eaglessoft.com/privacy-policy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a></small>
                             </form>
                         </section>
                         <section data-result class="pl-result">

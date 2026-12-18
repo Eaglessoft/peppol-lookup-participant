@@ -186,6 +186,16 @@
     gap: 12px;
 }
 
+.peppol-lookup-widget .pl-notice {
+    grid-column: 1 / -1;
+    color: var(--pl-muted);
+    font-size: 13px;
+}
+
+.peppol-lookup-widget .pl-notice a {
+    color: inherit;
+}
+
 .peppol-lookup-widget .pl-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
